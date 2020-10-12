@@ -1,3 +1,5 @@
+# 安装步骤
+
 - 使用git clone 拷贝仓库（默认分支hexo）
 ```
 git clone git@github.com:Guanruiting/Guanruiting.github.io.git
